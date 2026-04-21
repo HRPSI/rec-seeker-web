@@ -1,0 +1,15 @@
+services:
+  rec-seeker-web-dev:
+    image: rec-seeker-web:development
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        ENVIRONMENT: development
+    container_name: rec-seeker-web-dev
+    ports:
+      - '4000:4000'
+    environment:
+      - NODE_ENV=development
+      - PORT=4000
+    restart: unless-stopped

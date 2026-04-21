@@ -1,0 +1,6 @@
+/dist
+/coverage
+.angular
+.idea
+.vscode
+node_modules/
